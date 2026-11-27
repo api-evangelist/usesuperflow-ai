@@ -1,4 +1,4 @@
-# usesuperflow-ai
+# Superflow
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usesuperflow-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usesuperflow.ai/
+Superflow provides AI‑powered QA agents that automatically check website changes. Their platform lets teams define checklists, run AI agents to verify updates, and approve or reject changes without manual effort. The service is hosted at usesuperflow.ai and offers a no‑login demo, documentation, and public API endpoints for integration.
+
+**Areas:** QA · Website Review · AI Review Agents · Integrations · White Label · Workflow · Monitoring · Accessibility
+
+## Superflow on APIs.io
+
+Everything profiled for Superflow is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usesuperflow-ai/](https://apis.io/providers/usesuperflow-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Superflow API](https://apis.io/apis/usesuperflow-ai/usesuperflow-ai-api/) — Superflow API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetResponse](https://apis.io/schemas/usesuperflow-ai/usesuperflow-ai-get-response/)
+- [PostApiToolsAiVisibilityRequest](https://apis.io/schemas/usesuperflow-ai/usesuperflow-ai-post-api-tools-ai-visibility-request/)
+- [PostApiToolsJsonLdValidatorRequest](https://apis.io/schemas/usesuperflow-ai/usesuperflow-ai-post-api-tools-json-ld-validator-request/)
+- [PostApiToolsLlmsTxtGeneratorRequest](https://apis.io/schemas/usesuperflow-ai/usesuperflow-ai-post-api-tools-llms-txt-generator-request/)
+- [PostApiToolsMeetingPlannerRequest](https://apis.io/schemas/usesuperflow-ai/usesuperflow-ai-post-api-tools-meeting-planner-request/)
+- [PostResponse](https://apis.io/schemas/usesuperflow-ai/usesuperflow-ai-post-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usesuperflow Ai Context](https://apis.io/jsonld/usesuperflow-ai/usesuperflow-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Superflow API Rules](https://apis.io/rules/usesuperflow-ai/usesuperflow-ai-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Superflow Authentication](https://apis.io/security/usesuperflow-ai/usesuperflow-ai-authentication/)
+- [Superflow Domain Security](https://apis.io/security/usesuperflow-ai/usesuperflow-ai-domain-security/)
+- [Superflow Trust Center](https://apis.io/security/usesuperflow-ai/usesuperflow-ai-trust-center/)
+- [Superflow Vulnerability Disclosure](https://apis.io/security/usesuperflow-ai/usesuperflow-ai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Superflow Plans Pricing](https://apis.io/plans/usesuperflow-ai/usesuperflow-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usesuperflow.ai/)
+- [Documentation](https://docs.usesuperflow.ai/)
+- [Getting started](https://usesuperflow.ai/docs/no-code-platforms/webflow/setup)
+- [Pricing](https://usesuperflow.ai/pricing)
+- [Changelog](https://usesuperflow.ai/docs/changelog/changelog)
+- [Blog](https://usesuperflow.ai/blog)
+- [Security](https://usesuperflow.ai/security)
+- [Terms of service](https://usesuperflow.ai/terms)
+- [Privacy policy](https://usesuperflow.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 60.2** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 52.4 |
+| Access clarity | 54.9 |
+
+**Agent readiness 28.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usesuperflow-ai/](https://apis.io/providers/usesuperflow-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Superflow: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usesuperflow-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
